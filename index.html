@@ -1,3 +1,29 @@
-<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Taller en Video | Rebanadas de Pastel</title><style>
+<!-- FocoFlow Traqueamento: pixel FATIAS DE BOLO 1719147119065154 + UTMs (eventos no dashboard; navegador Meta segue via Utmify, sem duplicar) -->
+<script>
+(function(){var CFG="a3dbea97-6e74-4020-8216-594b773de7e3",EP="https://focoflownovo.vercel.app/api/pixel/event";
+var keys=["utm_source","utm_medium","utm_campaign","utm_content","utm_term","src","sck"];
+var params=new URLSearchParams(location.search),saved={};
+try{saved=JSON.parse(localStorage.getItem("focoflow_utms")||"{}")}catch(e){}
+keys.forEach(function(k){if(params.get(k))saved[k]=params.get(k)});
+try{localStorage.setItem("focoflow_utms",JSON.stringify(saved))}catch(e){}
+function cookie(n){var m=document.cookie.match(new RegExp("(^| )"+n+"=([^;]+)"));return m?m[2]:null}
+function send(name){var p=JSON.stringify({config_id:CFG,event_name:name,event_id:"ff-"+Date.now()+"-"+Math.random().toString(36).slice(2,10),url:location.href,referrer:document.referrer,utms:saved,fbp:cookie("_fbp"),fbc:cookie("_fbc")||(params.get("fbclid")?"fb.1."+Date.now()+"."+params.get("fbclid"):null),content_name:document.title});
+if(navigator.sendBeacon)navigator.sendBeacon(EP,new Blob([p],{type:"application/json"}));
+else fetch(EP,{method:"POST",headers:{"content-type":"application/json"},body:p,keepalive:true}).catch(function(){})}
+window.focoflowPixel={track:send};
+send("PageView");send("ViewContent");
+function decorate(){var sck=["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].filter(function(k){return saved[k]}).map(function(k){return k+"="+encodeURIComponent(saved[k])}).join("&");
+document.querySelectorAll("a[href]").forEach(function(a){var href=a.getAttribute("href")||"";
+if(!/hotmart|pay\.hotmart|checkout/i.test(href))return;
+try{var u=new URL(a.href);keys.forEach(function(k){if(saved[k]&&!u.searchParams.get(k))u.searchParams.set(k,saved[k])});
+if(sck&&!u.searchParams.get("sck"))u.searchParams.set("sck",sck);a.href=u.toString()}catch(e){}})}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",decorate);else decorate();
+[800,2000,4000].forEach(function(t){setTimeout(decorate,t)});
+document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a[href],button");if(!a)return;
+var href=a.getAttribute&&a.getAttribute("href")||"";decorate();
+if(/hotmart|pay\.hotmart|checkout/i.test(href))send("InitiateCheckout")},true);
+})();
+</script>
+<!-- /FocoFlow Traqueamento --><!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Taller en Video | Rebanadas de Pastel</title><style>
 :root{color-scheme:light;--ink:#29151f;--bg:#fbf4ee;--muted:#654755;--accent:#7b3357}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}main{max-width:60rem;margin:auto;padding:clamp(1.1rem,5vw,3.4rem)}.receipt{text-align:center;margin:0 0 1rem;font-weight:650;color:var(--muted)}.hero{display:block;width:100%;height:auto;border-radius:1.05rem}.content{max-width:44rem;margin:auto;padding:clamp(1.2rem,4vw,2.3rem) 0}.eyebrow{font-weight:740;color:var(--accent);font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.3rem}h1,h2{font-family:Georgia,serif;text-wrap:balance;line-height:1.12}h1{font-size:clamp(2rem,5.2vw,3.4rem);margin:.15rem 0 .8rem}h2{font-size:clamp(1.35rem,3.3vw,2rem);margin:.35rem 0 .8rem}.benefits{padding:0;list-style:none;display:grid;gap:.65rem}.benefits li{background:#fffdfa;border:1px solid #eadadf;border-radius:.75rem;padding:.65rem .9rem}.price{font-size:1.75rem;font-weight:800;margin:.15rem 0}.quiet{color:var(--muted);margin:.3rem 0}.payment{border:1px solid #e0cbd3;padding:clamp(1rem,3vw,1.65rem);border-radius:1rem;background:#fffdfa;margin-top:1.4rem}footer{text-align:center;color:var(--muted);font-size:.9rem;padding:0 1rem 1.2rem}</style>
 <main><p class="receipt">Complemento opcional para tu compra en Hotmart</p><img class="hero" src="curso.jpg" width="1920" height="640" alt="Taller Rebanadas de Pastel: de principio a fin"><section class="content"><p class="eyebrow">24 clases en español · 10 módulos</p><h1>Del bizcocho a la rebanada lista para vender</h1><p>Mira cómo se preparan los rellenos, cómo se montan las capas y qué puedes hacer para que las porciones se vean bien desde el corte hasta el empaque.</p><ul class="benefits"><li><strong>Prepara y monta:</strong> bizcochos, almíbares, ganache y chantilly.</li><li><strong>Amplía tu menú:</strong> sabores frutales, chocolate, chocoflan y opciones de temporada.</li><li><strong>Organiza la venta:</strong> corte, porciones, empaque y cálculo de precios.</li></ul><div class="payment"><h2>Taller en Video: Rebanadas de Pastel</h2><p class="price">US$ 19,90</p><p class="quiet">Pago único. Agregar el taller es opcional y no cambia tu compra inicial.</p><!-- HOTMART - Sales Funnel Widget --><div id="hotmart-sales-funnel"></div><script src="https://checkout.hotmart.com/lib/hotmart-checkout-elements.js"></script><script>checkoutElements.init('salesFunnel').mount('#hotmart-sales-funnel')</script><!-- HOTMART - Sales Funnel Widget --></div></section></main><footer>Taller Rebanadas de Pastel · Acceso a través de Hotmart</footer></html>
